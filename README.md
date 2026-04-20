@@ -73,7 +73,10 @@ python -m venv .venv
 # 4. Install dependencies
 pip install -r requirements.txt
 
-# 5. Train the model (takes ~15 min on CPU, ~2 min on GPU)
+# 5. # 5. Setup Model (Choose one):
+# a) Download pre-trained weights from the Releases page and place in model/saved/
+# OR
+# b) Train the model (takes ~15 min on CPU, ~2 min on GPU)
 python model/trainer.py
 
 # 6. Launch the app
