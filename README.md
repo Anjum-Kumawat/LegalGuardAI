@@ -59,7 +59,7 @@ URL → Scraper → Translator → Chunker → Legal-BERT → Keyword Scanner
 
 ```powershell
 # 1. Clone the repo
-git clone https://github.com/<YOUR-USERNAME>/LegalGuardAI.git
+git clone https://github.com/<Anjum-Kumawat>/LegalGuardAI.git
 cd LegalGuardAI
 
 # 2. Create virtual environment
