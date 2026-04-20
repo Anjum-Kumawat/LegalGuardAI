@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Model weights (too large for git)
+model/saved/*.pt
+model/saved/*.pth
+model/saved/*.bin
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+audit_history.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS files
+desktop.ini
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Local test files
+test_output/
+*.test.eml
+*.test.pdf
+
+# Secrets
+*.key
+*.pem
+secrets.json
